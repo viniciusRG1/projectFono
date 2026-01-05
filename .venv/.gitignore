@@ -1,0 +1,7 @@
+# created by virtualenv automatically
+.venv/
+venv/
+__pycache__/
+src/backend/configuracaoFirebase/*.json
+src/backend/configuracaoFirebase/.env
+.env
